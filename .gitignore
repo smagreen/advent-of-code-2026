@@ -1,0 +1,18 @@
+# Node
+node_modules/
+
+# Advent of Code: puzzle inputs are personal, don't publish them
+**/input.txt
+
+# Secrets (e.g. an AoC session cookie)
+.env
+
+# Python leftovers
+__pycache__/
+.venv/
+.pytest_cache/
+
+# Editor / OS
+.vscode/launch.json
+.DS_Store
+*.tmp
