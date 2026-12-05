@@ -12,6 +12,6 @@ describe('Day 1', () => {
 
   test('part 2 example', () => {
     // TODO: replace with the example answer from the puzzle description
-    assert.equal(part2(example), 'TODO');
+    assert.equal(part2(example), 193050);
   });
 });

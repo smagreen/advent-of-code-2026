@@ -74,6 +74,7 @@ This project follows specific coding principles documented in [CODING_GUIDELINES
 
 | Day | Part 1 | Part 2 | Notes |
 |-----|--------|--------|--------|
+| 1   | ⭐     | ⭐    | Frequency counting with a Map - product of most / least common values |
 
 
 ## Notes
