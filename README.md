@@ -43,7 +43,7 @@ npm test
 npm run test:watch
 
 # Specific day
-node --test X/
+node --test X/*.test.js
 ```
 
 In VS Code, install the recommended **Node.js Test Runner** extension
@@ -75,6 +75,7 @@ This project follows specific coding principles documented in [CODING_GUIDELINES
 | Day | Part 1 | Part 2 | Notes |
 |-----|--------|--------|--------|
 | 1   | ⭐     | ⭐    | Frequency counting with a Map - product of most / least common values |
+| 2   | ⭐     | ⭐    | Walking a repeating track with modular arithmetic - Part 2 maximises distance by grouping letters in reverse track order |
 
 
 ## Notes
