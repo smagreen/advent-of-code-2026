@@ -24,10 +24,9 @@ export function part1(program) {
 
 export function part2(program) {
   // Need to order the program to maximise the distance travelled:
-  // - group repeated letters together: each repeat costs a full lap
-  // - order the groups backwards round the track (v, b, g, y, o, r): stepping back one letter costs
-  //   nearly a full lap, stepping forward costs 1
-  // - try each letter as the starting group and keep the best
+  // order the groups backwards round the track (v, b, g, y, o, r):
+  // try each letter as the starting group and keep the best
+
   let best = 0;
 
   for (const start of WAYPOINTS) {
