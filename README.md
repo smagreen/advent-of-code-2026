@@ -77,6 +77,7 @@ This project follows specific coding principles documented in [CODING_GUIDELINES
 | 1   | ⭐     | ⭐    | Frequency counting with a Map - product of most / least common values |
 | 2   | ⭐     | ⭐    | Walking a repeating track with modular arithmetic - Part 2 maximises distance by grouping letters in reverse track order |
 | 3   | ⭐     | ⭐    | Counting squares of trees on a grid - Part 2 adds rotated squares by turning each side 90° |
+| 4   | ⭐     | ⭐    | Shortest repeating colour pattern with ? wildcards - Part 2 runs the same check on the whole input as one string |
 
 
 ## Notes
